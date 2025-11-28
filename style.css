@@ -1,0 +1,4 @@
+.status-pending { background-color: #fff3cd; color: #856404; }
+.status-accepted { background-color: #d4edda; color: #155724; }
+.status-rejected { background-color: #f8d7da; color: #721c24; }
+.upload-btn { background-color: #337ab7; color: white; padding: 5px 10px; border-radius: 4px; }
